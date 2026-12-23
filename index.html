@@ -26,6 +26,7 @@
   .programs span.pill { display:inline-block; background:#eef3f8; color:var(--accent); border-radius:999px; padding:3px 12px; margin:4px 6px 4px 0; font-size:.9rem; }
   .btn { display:inline-block; background:var(--accent); color:#fff; padding:10px 20px; border-radius:6px; text-decoration:none; font-weight:600; }
   .btn:hover { opacity:.9; }
+  .cv-buttons { display:flex; gap:12px; flex-wrap:wrap; }
   .links { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:12px; }
   .links a { display:block; border:1px solid var(--line); border-radius:6px; padding:12px 14px; color:var(--fg); text-decoration:none; background:#fff; }
   .links a:hover { border-color:var(--accent); }
@@ -104,7 +105,10 @@
   <section id="cv">
     <h2><span class="ja">CV・業績</span><span class="en">CV</span></h2>
     <p><span class="ja">学歴・経歴、論文、講演・口頭発表、受賞、所属学会などの業績は、CVにまとめています。</span><span class="en">My education, career, publications, presentations, awards, and society memberships are summarized in my CV.</span></p>
-    <p><a class="btn" href="files/CV_白岩元彦.pdf" download><span class="ja">CVをダウンロード（PDF）</span><span class="en">Download CV (PDF)</span></a></p>
+    <p class="cv-buttons">
+      <a class="btn" href="files/CV_和文_261223.pdf" download><span class="ja">CV（和文）PDFをダウンロード</span><span class="en">Download CV (Japanese, PDF)</span></a>
+      <a class="btn" href="files/CV_English_261223.pdf" download><span class="ja">CV（英文）PDFをダウンロード</span><span class="en">Download CV (English, PDF)</span></a>
+    </p>
     <p class="muted"><span class="ja">最終更新：2026年12月</span><span class="en">Last updated: December 2026</span></p>
   </section>
 
