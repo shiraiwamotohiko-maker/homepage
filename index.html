@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Motohiko SHIRAIWA</title>
+<style>
+  :root { --fg:#222; --muted:#666; --accent:#1f4e79; --bg:#fafafa; --card:#fff; --line:#e3e3e3; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Hiragino Sans","Yu Gothic UI","Meiryo",system-ui,sans-serif; color:var(--fg); background:var(--bg); line-height:1.7; }
+  header { background:var(--accent); color:#fff; padding:28px 20px; }
+  header .inner { max-width:960px; margin:0 auto; }
+  header h1 { margin:0; font-size:1.6rem; letter-spacing:.02em; }
+  header p { margin:4px 0 0; opacity:.9; font-size:.95rem; }
+  nav { background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+  nav ul { list-style:none; margin:0 auto; padding:0 20px; max-width:960px; display:flex; gap:24px; align-items:center; }
+  nav a { display:block; padding:14px 0; color:var(--fg); text-decoration:none; font-weight:600; font-size:.95rem; border-bottom:3px solid transparent; }
+  nav a:hover { border-bottom-color:var(--accent); color:var(--accent); }
+  .lang-btn { margin-left:auto; background:none; border:1px solid var(--accent); color:var(--accent); border-radius:999px; padding:4px 14px; font-size:.85rem; font-weight:600; cursor:pointer; font-family:inherit; }
+  .lang-btn:hover { background:var(--accent); color:#fff; }
+  main { max-width:960px; margin:0 auto; padding:24px 20px 60px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:24px 28px; margin-bottom:24px; scroll-margin-top:60px; }
+  section h2 { margin:0 0 16px; font-size:1.25rem; color:var(--accent); border-left:4px solid var(--accent); padding-left:10px; }
+  .profile p { margin:6px 0; }
+  .muted { color:var(--muted); font-size:.92rem; }
+  .programs span.pill { display:inline-block; background:#eef3f8; color:var(--accent); border-radius:999px; padding:3px 12px; margin:4px 6px 4px 0; font-size:.9rem; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; padding:10px 20px; border-radius:6px; text-decoration:none; font-weight:600; }
+  .btn:hover { opacity:.9; }
+  .links { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:12px; }
+  .links a { display:block; border:1px solid var(--line); border-radius:6px; padding:12px 14px; color:var(--fg); text-decoration:none; background:#fff; }
+  .links a:hover { border-color:var(--accent); }
+  .links strong { display:block; color:var(--accent); font-size:.95rem; }
+  .links small { color:var(--muted); word-break:break-all; }
+  .news-list { list-style:none; margin:0; padding:0; }
+  .news-list > li { border-bottom:1px solid var(--line); padding:14px 0; }
+  .news-list > li:last-child { border-bottom:none; }
+  .news-date { color:var(--muted); font-size:.88rem; font-variant-numeric:tabular-nums; }
+  .news-title { font-weight:600; margin:2px 0; }
+  .news-body { margin:4px 0 0; font-size:.95rem; }
+  .news-links { margin:6px 0 0; padding:0; list-style:none; font-size:.92rem; }
+  .news-links a { color:var(--accent); }
+  .tag { display:inline-block; font-size:.75rem; background:var(--accent); color:#fff; border-radius:3px; padding:0 6px; margin-right:6px; vertical-align:2px; }
+  main > section { min-width:0; }
+  footer { text-align:center; color:var(--muted); font-size:.85rem; padding:20px; }
+  @media (max-width:600px) { nav ul { gap:16px; } section { padding:18px; } }
+
+  /* 言語切り替え: html[lang] に応じて表示する方を選ぶ */
+  html[lang="ja"] .en { display:none; }
+  html[lang="en"] .ja { display:none; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner">
+    <h1>Motohiko SHIRAIWA</h1>
+    <p><span class="ja">白岩 元彦</span><span class="en">Homepage</span></p>
+  </div>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#home">HOME</a></li>
+    <li><a href="#research">RESEARCH</a></li>
+    <li><a href="#cv">CV</a></li>
+    <li><a href="#news">NEWS</a></li>
+    <li><a href="#links">LINKS</a></li>
+    <li><a href="#contact">CONTACT</a></li>
+    <li><button type="button" id="lang-toggle" class="lang-btn">English</button></li>
+  </ul>
+</nav>
+
+<main>
+
+  <section id="home" class="profile">
+    <h2>HOME</h2>
+    <p><strong>Motohiko SHIRAIWA</strong></p>
+    <p><span class="ja">博士課程後期学生／横浜国立大学 非常勤教員</span><span class="en">Doctoral Student ／ Part-time Lecturer, Yokohama National University</span></p>
+    <p class="muted">Transportation Urban Engineering Lab. (Matsuyuki, Tanaka &amp; Abe Lab)<br>
+      Graduate School of Urban Innovation, Yokohama National University</p>
+    <div class="programs">
+      <span class="pill">2026-2028 YNU-SPRING Program</span>
+      <span class="pill">2026-2028 YNU-ROSE Program</span>
+    </div>
+  </section>
+
+  <section id="research">
+    <h2><span class="ja">研究内容</span><span class="en">Research</span></h2>
+    <p><span class="ja">私の研究の最終的な目標は、都市交通があることで人々の生活が豊かになる、そうした都市交通の実現に向けた計画手法の構築です。これまで、オンデマンド交通の導入可能性や、公共交通軸の設定手法の構築に取り組んできました。関心の中心は、人々が都市の中でどのように移動し、その移動が街の活動にどう影響するかにあります。近年広がったスマートフォンのGPSデータを手がかりに、移動の実態を細かく捉え、交通手段の推定や分析に取り組んでいます。特に、路面上の公共交通軸の設定が沿線の都市活動や移動量にどのような効果をもたらすのか、因果推論の考え方を用いて明らかにしたいと考えています。今後はビッグデータを用いて、機械学習や因果推論の観点から実証的な交通政策研究に取り組んでいきたいと考えています。</span><span class="en">My ultimate goal is to develop planning methods for realizing urban transportation that enriches people's lives. To date, I have worked on the feasibility of introducing on-demand transport and on methods for setting public transport corridors. My main interest lies in how people move within cities and how that movement affects urban activity. Drawing on GPS data from smartphones, which have become widely available in recent years, I work on capturing travel behavior in detail and on estimating and analyzing travel modes. In particular, I aim to clarify, using causal inference, how the setting of road-based public transport corridors affects urban activity and travel volumes along the corridors. Going forward, I plan to use big data to pursue empirical transportation policy research from the perspectives of machine learning and causal inference.</span></p>
+    <p><strong><span class="ja">研究キーワード：</span><span class="en">Keywords:</span></strong>
+      <span class="ja">都市交通計画 ／ 土木計画学 ／ 交通政策</span>
+      <span class="en">Urban transportation planning ／ Civil engineering planning ／ Transport policy</span></p>
+    <p><strong><span class="ja">研究分野：</span><span class="en">Research field:</span></strong>
+      <span class="ja">社会基盤（土木・建築・防災）／ 土木計画学、交通工学／ 交通計画、交通政策、土木計画学</span>
+      <span class="en">Social infrastructure (civil engineering, architecture, disaster prevention) ／ Civil engineering planning, transportation engineering ／ Transportation planning, transport policy, civil engineering planning</span></p>
+    <h3><span class="ja">研究課題</span><span class="en">Research project</span></h3>
+    <ul>
+      <li><span class="ja">羽沢横浜国大周辺における端末オンデマンド交通の導入可能性に関する研究（2023-2025）</span><span class="en">Study on the feasibility of introducing on-demand feeder transport around Hazawa-Yokohama-Kokudai Station (2023–2025)</span></li>
+      <li><span class="ja">スマートフォンGPSデータと因果推論を用いた路面上の公共交通軸の設定に関する研究（2024-）</span><span class="en">Study on the setting of road-based public transport corridors using smartphone GPS data and causal inference (2024–)</span></li>
+    </ul>
+    <p class="muted"><span class="ja">研究内容の紹介文は後日追加します。</span><span class="en">A description of my research will be added later.</span></p>
+  </section>
+
+  <section id="cv">
+    <h2><span class="ja">CV・業績</span><span class="en">CV</span></h2>
+    <p><span class="ja">学歴・経歴、論文、講演・口頭発表、受賞、所属学会などの業績は、CVにまとめています。</span><span class="en">My education, career, publications, presentations, awards, and society memberships are summarized in my CV.</span></p>
+    <p><a class="btn" href="files/CV_白岩元彦.pdf" download><span class="ja">CVをダウンロード（PDF）</span><span class="en">Download CV (PDF)</span></a></p>
+    <p class="muted"><span class="ja">最終更新：2026年12月</span><span class="en">Last updated: December 2026</span></p>
+  </section>
+
+  <section id="news">
+    <h2>NEWS</h2>
+    <!-- 新着情報: 新しいものを一番上に追加してください。
+         日付（date）・タグ（tag）・見出し（title）・本文（body）・リンク（a タグ）を書き換えるだけで更新できます。
+         日本語と英語の両方を書く場合は、class="ja" と class="en" の span を並べてください。 -->
+    <ul class="news-list">
+
+      <li class="ja">
+        <div class="news-date">2026-12-19</div>
+        <div class="news-title"><span class="tag">受賞</span>ISMT 2026において「Best Presentation Award」を受賞</div>
+        <p class="news-body">2026年12月18～19日にシンガポールで開催されたISMT 2026において、大学院都市イノベーション学府の白岩元彦が「Best Presentation Award」を受賞しました。受賞した研究は、GTFSデータを用いて疎なGPSデータからバスと自動車を見分ける交通手段推定の精度を高めるものです。約1分間隔の粗いGPSデータでも誤分類を大きく減らせることを示した点が評価されました。</p>
+      </li>
+
+      <li class="en">
+        <div class="news-date">2026-12-19</div>
+        <div class="news-title"><span class="tag">Award</span>Received the Best Presentation Award at ISMT 2026</div>
+        <p class="news-body">I received the Best Presentation Award at the 8th International Symposium on Multimodal Transportation (ISMT 2026), held in Singapore on December 18–19, 2026. The award-winning study, "Evaluating GTFS-Derived Features for Reducing Bus–Car Misclassification in GPS-Based Travel Mode Detection Using Sparse GPS Data," showed that misclassification can be substantially reduced even with sparse GPS data recorded at about one-minute intervals.</p>
+      </li>
+
+      <li>
+        <div class="news-date">2024-07-24</div>
+        <div class="news-title"><span class="tag"><span class="ja">事例掲載</span><span class="en">Case study</span></span><span class="ja">内閣府「第2回 総合知活用事例」に「ロカモビプロジェクト」の取り組みが選出</span><span class="en">Selected for the Cabinet Office's 2nd "Integrated Knowledge" case studies: the Loca-Mobi Project</span></div>
+        <p class="news-body"><span class="ja">内閣府が推進する「総合知」活用の実践事例として、横浜国立大学における「学生と地域の可能性を耕すロカモビプロジェクト」の取り組みが紹介されました。白岩が代表を務めるプロジェクトです。事例資料（PDF）も内閣府のページから確認できます。</span><span class="en">The Loca-Mobi Project, a Yokohama National University initiative that cultivates the potential of students and local communities, was introduced as a practical case of the "integrated knowledge" approach promoted by the Cabinet Office. I serve as the project's representative. The case study document (PDF) is also available on the Cabinet Office website.</span></p>
+        <ul class="news-links">
+          <li><a href="https://www8.cao.go.jp/cstp/sogochi/jirei_2kai.html" target="_blank" rel="noopener"><span class="ja">→ 掲載元（内閣府）</span><span class="en">→ Source (Cabinet Office)</span></a></li>
+        </ul>
+      </li>
+
+      <li>
+        <div class="news-date">2024-05-27</div>
+        <div class="news-title"><span class="tag"><span class="ja">受賞</span><span class="en">Award</span></span><span class="ja">第69回土木計画学研究発表会において「優秀ポスター賞」を受賞</span><span class="en">Outstanding Poster Award at the 69th Conference on Civil Planning (Spring Meeting)</span></div>
+        <p class="news-body"><span class="ja">2024年5月25～26日に北海道大学で開催された第69回土木計画学研究発表会・春大会において、大学院都市イノベーション学府（安部遼祐 准教授 指導）の研究発表「端末交通手段としてのオンデマンド交通の文脈効果に着目した需要特性に関する研究」が優秀ポスター賞を受賞しました。天候や時間的切迫度が交通手段選択に与える影響（文脈効果）を分析し、オンデマンド交通の需要特性や支払意思額を明らかにした点が評価されました。</span><span class="en">At the 69th Conference on Civil Planning (Spring Meeting), held May 25–26, 2024 at Hokkaido University, a presentation by a graduate student in the Graduate School of Urban Innovation (supervised by Associate Professor Ryosuke Abe), titled "Demand characteristics of on-demand transport as a feeder mode, focusing on contextual effects," received an Outstanding Poster Award. The study analyzed how weather and time urgency affect mode choice, clarifying the demand characteristics and willingness to pay for on-demand transport.</span></p>
+        <ul class="news-links">
+          <li><a href="https://www.ynu.ac.jp/hus/urban/32044/detail.html" target="_blank" rel="noopener"><span class="ja">→ 詳細（横浜国立大学）</span><span class="en">→ Details (Yokohama National University)</span></a></li>
+        </ul>
+      </li>
+
+      <li>
+        <div class="news-date">2024-05-14</div>
+        <div class="news-title"><span class="tag"><span class="ja">メディア</span><span class="en">Media</span></span><span class="ja">神奈川新聞に掲載：横浜・関内「予算5千円の個人経営店」を学生がマップ化</span><span class="en">Kanagawa Shimbun: Students map privately run restaurants in Kannai, Yokohama, with a budget of 5,000 yen</span></div>
+        <p class="news-body"><span class="ja">若者の視点で地域の魅力を再発見する取り組みとして、白岩をリーダーとする横浜国立大学の学生有志ら10名で作製した「関内マップ」が、神奈川新聞（カナロコ）で紹介されました。関内エリアの「個人経営」かつ「予算5,000円以内」の飲食店10店舗を学生が実際に訪問し、取材・執筆したものです。</span><span class="en">The "Kannai Map," created by about 10 Yokohama National University students led by me as a way to rediscover the appeal of the area from a young person's point of view, was featured in the Kanagawa Shimbun (Kanaloco). Students visited 10 independently run restaurants in the Kannai area, each with a budget of 5,000 yen or less, and reported on them.</span></p>
+        <ul class="news-links">
+          <li><a href="https://www.kanaloco.jp/news/life/article-1077448.html" target="_blank" rel="noopener"><span class="ja">→ 記事（神奈川新聞）</span><span class="en">→ Article (Kanagawa Shimbun)</span></a></li>
+        </ul>
+      </li>
+
+      <li>
+        <div class="news-date">2023-11-03</div>
+        <div class="news-title"><span class="tag"><span class="ja">受賞</span><span class="en">Award</span></span><span class="ja">全国学生デジタルまちづくりコンテスト「おだわらデジコン城下町」にて優秀賞を受賞</span><span class="en">Excellence Award at the national student digital town-planning contest "Odawara Digicon Castle Town"</span></div>
+        <p class="news-body"><span class="ja">小田原市主催の「おだわらデジコン城下町（全国学生デジタルまちづくりコンテスト2023 in ODAWARA）」において、白岩が参加したチームの提案が優秀賞を受賞しました。令和5年11月3日の最終審査での公開プレゼンテーションを経て選出されました。モビリティ・デザインの知見に基づく提案と、デジタル技術と城下町の歴史・文化を融合させた点が評価されました。</span><span class="en">At "Odawara Digicon Castle Town" (National Student Digital Town-Planning Contest 2023 in ODAWARA), hosted by the City of Odawara, a proposal from the team I was part of received an Excellence Award. The team was selected after a public presentation at the final review on November 3, 2023. The proposal was praised for drawing on mobility design expertise and combining digital technology with the history and culture of a castle town.</span></p>
+        <ul class="news-links">
+          <li><a href="https://www.chiiki.ynu.ac.jp/news/000252.html" target="_blank" rel="noopener"><span class="ja">→ 横浜国立大学 地域連携推進機構 ニュース</span><span class="en">→ Yokohama National University Regional Collaboration Organization (news)</span></a></li>
+          <li><a href="https://www.city.odawara.kanagawa.jp/field/municipality/digital/council/p36318.html" target="_blank" rel="noopener"><span class="ja">→ 小田原市 公式サイト（コンテスト結果）</span><span class="en">→ City of Odawara website (contest results)</span></a></li>
+        </ul>
+      </li>
+
+      <li>
+        <div class="news-date">2023-03-01</div>
+        <div class="news-title"><span class="tag"><span class="ja">インタビュー</span><span class="en">Interview</span></span><span class="ja">学生視点のデジタルキャンパスマップ「Y’s navi」開発インタビューが掲載</span><span class="en">Interview on the development of "Y's navi," a digital campus map from a student's perspective</span></div>
+        <p class="news-body"><span class="ja">横浜国立大学の在学生や教職員に広く親しまれているデジタルキャンパスマップ「Y’s navi」の開発プロジェクトを牽引したメンバーへのインタビュー記事が、大学公式サイト「挑戦する横国の学生たち」に掲載されました。学生ならではの視点を活かしたシステム開発の舞台裏や、運用から得られた学びについて紹介されています。</span><span class="en">An interview with the members who led the development of "Y's navi," a digital campus map widely used by students and staff at Yokohama National University, was published on the university's official site "Students of YNU Challenging Their Dreams." It covers the behind-the-scenes of building a system from a student's perspective and what was learned from operating it.</span></p>
+        <ul class="news-links">
+          <li><a href="https://www.ynu.ac.jp/special/venturespirit/036.php" target="_blank" rel="noopener"><span class="ja">→ 掲載記事（横浜国立大学）</span><span class="en">→ Article (Yokohama National University)</span></a></li>
+        </ul>
+      </li>
+
+    </ul>
+  </section>
+
+  <section id="links">
+    <h2>LINKS</h2>
+    <div class="links">
+      <a href="https://researchmap.jp/Motohiko-Shiraiwa" target="_blank" rel="noopener">
+        <strong>researchmap</strong><small>researchmap.jp/Motohiko-Shiraiwa</small></a>
+      <a href="https://orcid.org/0009-0007-4237-0770" target="_blank" rel="noopener">
+        <strong>ORCID</strong><small>orcid.org/0009-0007-4237-0770</small></a>
+      <a href="http://www.linkedin.com/in/motohiko-shiraiwa-08198b3b2" target="_blank" rel="noopener">
+        <strong>LinkedIn</strong><small>linkedin.com/in/motohiko-shiraiwa</small></a>
+      <a href="http://www.cvg.ynu.ac.jp/G4/index.html" target="_blank" rel="noopener">
+        <strong>Transportation Urban Engineering Lab.</strong><small>cvg.ynu.ac.jp/G4</small></a>
+      <a href="https://www.urban.ynu.ac.jp/english/index.html" target="_blank" rel="noopener">
+        <strong>Graduate School of Urban Innovation, YNU</strong><small>urban.ynu.ac.jp/english</small></a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>CONTACT</h2>
+    <p>E-mail: shiraiwa-motohiko-fn[at]ynu.jp <span class="muted"><span class="ja">（[at] を @ に置き換えてください）</span><span class="en">(replace [at] with @)</span></span></p>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 Motohiko SHIRAIWA. All Rights Reserved.
+</footer>
+
+<script>
+  (function () {
+    var KEY = "homepage-lang";
+    var root = document.documentElement;
+    var btn = document.getElementById("lang-toggle");
+    function apply(lang) {
+      root.setAttribute("lang", lang);
+      btn.textContent = lang === "ja" ? "English" : "日本語";
+      try { localStorage.setItem(KEY, lang); } catch (e) {}
+    }
+    var saved = null;
+    try { saved = localStorage.getItem(KEY); } catch (e) {}
+    apply(saved === "en" ? "en" : "ja");
+    btn.addEventListener("click", function () {
+      apply(root.getAttribute("lang") === "ja" ? "en" : "ja");
+    });
+  })();
+</script>
+
+</body>
+</html>
